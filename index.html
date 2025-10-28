@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogr</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'poppins', sans-serif;
+        }
+        body{
+            background: white;
+            color: rgb(46, 46, 46);
+        }
+        header{
+            background: linear-gradient(135deg, #ff8f70, #ff3d54);
+            color: white;
+            padding: 40px 10%;
+            border-bottom-left-radius: 100px;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 22px;
+        }
+        .menu{
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+        .menu a{
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            position: relative;
+        }
+        .menu a:hover{
+            text-decoration: underline;
+        }
+        .buttons{
+            display: flex;
+            gap: 10px;
+        }
+        .btn{
+            border: none;
+            padding: 8px 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+        .btn.white{
+            background: white;
+            color: #ff535d;
+        }
+        .btn.white:hover {
+      background: #ffe9ec;
+    }
+
+    .btn.transparent {
+      background: transparent;
+      border: 1px solid white;
+      color: white;
+    }
+
+    .btn.transparent:hover {
+      background: white;
+      color: #ff3d54;
+    }
+
+    .hero {
+      text-align: center;
+      margin-top: 80px;
+      margin-bottom: 100px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      color: #f8f8f8;
+      font-size: 15px;
+      margin-bottom: 25px;
+    }
+
+    .hero .btns {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    section {
+      padding: 100px 10%;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 80px;
+    }
+
+    .intro h2 {
+      color: #1f1f1f;
+      font-size: 26px;
+      margin-bottom: 60px;
+    }
+
+    .features {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+    }
+
+    .features img {
+      width: 45%;
+    }
+
+    .text-block {
+      width: 50%;
+    }
+
+    .text-block h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #1f1f1f;
+    }
+
+    .text-block p {
+      color: #555;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .dark-section {
+      background: #2c2d3f;
+      color: white;
+      border-top-right-radius: 100px;
+      border-bottom-left-radius: 100px;
+      padding: 100px 10%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+    }
+
+    .dark-section img {
+      width: 40%;
+    }
+
+    .dark-section .text {
+      width: 50%;
+    }
+
+    .dark-section h3 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: #2c2d3f;
+      color: white;
+      padding: 60px 10%;
+      border-top-right-radius: 100px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    footer h4 {
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    footer ul {
+      list-style: none;
+    }
+
+    footer ul li {
+      margin-bottom: 8px;
+    }
+
+    footer ul li a {
+      text-decoration: none;
+      color: #cfcfcf;
+      font-size: 13px;
+    }
+
+    footer ul li a:hover {
+      color: white;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/logo.svg" alt="1" width="30">
+                Bloger
+            </div>
+            <div class="menu">
+                <a href="#">Product</a>
+                <a href="#">Company</a>
+                <a href="#">Connect</a>
+            </div>
+            <div class="buttons">
+                <button class="btn transparent">Login</button>
+                <button class="btn white">Sign Up</button>
+            </div>
+        </nav>
+        <div class="hero">
+            <h1>A modern publishing platform</h1>
+            <p>Grow your audience and build your online brand</p>
+            <div class="btns">
+                <button class="btn white">Start for free</button>
+                <button class="btn transparent">Learn More</button>
+            </div>
+        </div>
+    </header>
+<section>
+    <div class="features">
+        <div class="text-block">
+            <h3>Introducing an extensible editor</h3>
+            <p>Blogr features an exceedingly intuitive interface which lets you focus on one thing: creating content. 
+          The editor supports management of multiple blogs and allows easy manipulation of embeds such as images, 
+          videos, and Markdown. Extensibility with plugins and themes provide easy ways to add functionality or 
+          change the looks of a blog.</p>
+          <h3>Robust content management</h3>
+          <p>Flexible content management enables users to easily move through posts. Increase the usability of your 
+          blog by adding customized categories, sections, format, or flow. With this functionality, you’re in full 
+          control.</p>
+        </div>
+        <img src="./images/illustration-editor-desktop.svg" alt="editor">
+    </div>
+</section>
+<div class="dark-section">
+    <img src="./images/illustration-phones.svg" alt="phones">
+    <div class="text">
+        <h3>State of the Art Infrastructure</h3>
+        <p>With reliability and speed in mind, worldwide data centers provide the backbone for ultra-fast connectivity. 
+      This ensures your site will load instantly, no matter where your readers are, keeping your site competitive.</p>
+    </div>
+</div>
+
+<section>
+    <div class="features">
+      <img src="./images/illustration-laptop-desktop.svg" alt="laptop">
+      <div class="text-block">
+        <h3>Free, open, simple</h3>
+        <p>Blogr is a free and open source application backed by a large community of helpful developers. 
+          It supports features such as code syntax highlighting, RSS feeds, social media integration, third-party 
+          commenting tools, and works seamlessly with Google Analytics.</p>
+        <h3>Powerful tooling</h3>
+        <p>Batteries included. We built a simple and straightforward CLI tool that makes customization and deployment a breeze, 
+          but capable of producing even the most complicated sites.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="logo">Blogr</div>
+    <div>
+      <h4>Product</h4>
+      <ul>
+        <li><a href="#">Overview</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Marketplace</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Integrations</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Team</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Newsletter</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
